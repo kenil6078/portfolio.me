@@ -1,0 +1,72 @@
+.window{
+          // height: 300px;
+          border-radius: 0.85rem;
+          background-color:#060606;
+          overflow: hidden;
+          height: 100%;
+          
+
+          .nav{
+                    padding-inline: 0.75rem;
+                    padding-block: 0.5rem;
+                    display: flex;
+                    color: gray;
+                    border-bottom: 1px solid rgba(245, 245, 245, 0.304);
+                    gap: 1.7rem;
+                    align-items: center;
+                    justify-content: space-between;
+                    .dots{
+                              display: flex;
+                              gap: 0.4rem;
+                              cursor: pointer;
+
+                               .dot{
+                              height: 15px;
+                              width: 15px;
+                              background-color: white;
+                              border-radius: 50%;
+                              }
+                              .red{
+                                        background-color: red;
+                              }
+                              .yellow{
+                                        background-color: yellow;
+                              }
+                              .green{
+                                        background-color: rgb(26, 214, 26);
+                              }
+                    }
+                    .folder{
+                              display: flex;
+                              align-items: center;
+                              gap: 1rem;
+                              img{
+                                        width: 1.6rem;
+                                        height: 1.4rem;
+                                        object-fit: cover;
+                              }
+                    }
+                    .items{
+                              display: flex;
+                              align-items: center;
+                              justify-content: end;
+                              img{
+                                        height: 1.5rem;
+                                        width: 1.6rem;
+                              }
+                    }
+                   
+          }
+
+          .main-content{
+                    height: 100%;
+          }
+
+          *::-webkit-scrollbar{
+                    width: 8px;
+          }
+          *::-webkit-scrollbar-thumb{
+                    background-color: rgb(181, 179, 179);
+                    border-radius: 4px;
+          }
+}

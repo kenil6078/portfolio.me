@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97",
+    "title": "Scheds – A Course Schedule Generator",
+    "description": "A comprehensive course schedule generator built to manage subjects, timings, and instructors efficiently.",
+    "tags": ["ASP.NET Core", "C#", "Entity Framework", "SQL Server", "Bootstrap"],
+    "repoLink": "https://github.com/example/scheds",
+    "demoLink": "https://scheds-demo.netlify.app"
+  },
+  {
+    "id": 2,
+    "image": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d",
+    "title": "DevConnect – Social Network for Developers",
+    "description": "A social networking platform where developers can connect, share posts, and collaborate.",
+    "tags": ["React", "Node.js", "Express", "MongoDB", "JWT"],
+    "repoLink": "https://github.com/example/devconnect",
+    "demoLink": "https://devconnect-demo.netlify.app"
+  },
+  {
+    "id": 3,
+    "image": "https://images.unsplash.com/photo-1508780709619-79562169bc64",
+    "title": "ShopEase – E-Commerce Web App",
+    "description": "A full-stack e-commerce application with product listings, cart, and secure checkout.",
+    "tags": ["React", "Redux", "Node.js", "Stripe", "MongoDB"],
+    "repoLink": "https://github.com/example/shopease",
+    "demoLink": "https://shopease-demo.netlify.app"
+  },
+  {
+    "id": 4,
+    "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085",
+    "title": "Taskify – Task Management App",
+    "description": "A productivity app to manage daily tasks, deadlines, and priorities.",
+    "tags": ["React", "Tailwind CSS", "Firebase", "Authentication"],
+    "repoLink": "https://github.com/example/taskify",
+    "demoLink": "https://taskify-demo.netlify.app"
+  },
+  {
+    "id": 5,
+    "image": "https://images.unsplash.com/photo-1537432376769-00a0c1bcb4a1",
+    "title": "PortfolioX – Developer Portfolio",
+    "description": "A modern and responsive personal portfolio website for developers.",
+    "tags": ["React", "Vite", "Tailwind CSS", "Framer Motion"],
+    "repoLink": "https://github.com/example/portfoliox",
+    "demoLink": "https://portfoliox-demo.netlify.app"
+  },
+  {
+    "id": 6,
+    "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4",
+    "title": "Blogify – Full Stack Blog Platform",
+    "description": "A blogging platform with user authentication, CRUD posts, and comments.",
+    "tags": ["Node.js", "Express", "MongoDB", "EJS", "JWT"],
+    "repoLink": "https://github.com/example/blogify",
+    "demoLink": "https://blogify-demo.netlify.app"
+  },
+  {
+    "id": 7,
+    "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c",
+    "title": "WeatherNow – Real-Time Weather App",
+    "description": "A real-time weather application using public APIs with location support.",
+    "tags": ["JavaScript", "API", "HTML", "CSS", "OpenWeather"],
+    "repoLink": "https://github.com/example/weathernow",
+    "demoLink": "https://weathernow-demo.netlify.app"
+  }
+]

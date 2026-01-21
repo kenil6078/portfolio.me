@@ -1,0 +1,32 @@
+.dock{
+          display: flex;
+          position:absolute;
+          bottom: 1rem;
+          left: 50%;
+          transform: translateX(-50%);
+          background-color:rgba(255, 255, 255, 0.338);
+          padding-inline: 1rem;
+          padding-block: 0.05rem;
+          border-radius: 0.95rem;
+          backdrop-filter: blur(80px);
+
+          .icon{
+                    padding: 0.2rem;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    aspect-ratio: 1/1;
+                    transition: all 0.5s cubic-bezier(0.19, 1, 0.22, 1);
+
+                    img{
+                              width: 4rem;
+                    }
+          }
+
+          .icon:hover{
+                    transform: scale(1.20) translateY(-20%);
+          }
+          .icon:hover + .icon , .icon:has(+ .icon:hover){
+                    transform: scale(1.1) translateY(-10%);
+          }
+}
